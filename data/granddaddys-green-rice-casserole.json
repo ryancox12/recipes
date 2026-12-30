@@ -1,0 +1,32 @@
+{
+ "title": "Granddaddy’s Green Rice Casserole",
+ "description": "Creamy green chili rice with double the cheese and a little jalapeño.",
+ "category": "Side dish",
+ "servings": 8,
+ "cook_minutes": 50,
+ "facts": ["350°F oven", "Bake 50 min, covered", "Serves 8"],
+ "image": "green-rice-casserole.png",
+ "ingredients": [
+  "1½ cups uncooked instant rice, washed",
+  "1 pint sour cream",
+  "1 can (10½ oz) cream of celery soup",
+  "2 cans (4 oz each) chopped green chilies, undrained",
+  "1-inch piece of jalapeño, finely chopped",
+  "Salt, to taste",
+  "4 cups shredded cheese (a mix of sharp cheddar and Colby Jack, or whatever is in the fridge)",
+  "Butter, for the baking dish"
+ ],
+ "steps": [
+  ["Wash the rice", "Rinse the rice in a fine-mesh strainer under cold water, then drain it well."],
+  ["Heat the oven", "Heat the oven to 350°F."],
+  ["Cook the rice", "Cook the rice following the directions on the box."],
+  ["Mix the filling", "In a large bowl, stir the cooked rice, sour cream, soup, green chilies with their liquid, jalapeño and salt until blended."],
+  ["Combine the cheese", "Toss the cheeses together so every layer gets some of each."],
+  ["Butter the dish", "Lightly butter a 13 × 9-inch baking dish."],
+  ["Build the first layer", "Spread half the rice mixture in the dish and top with 2 cups of the cheese."],
+  ["Repeat", "Add the rest of the rice mixture, then the last 2 cups of cheese."],
+  ["Cover and bake", "Cover the dish and bake for 50 minutes."]
+ ],
+ "note": "Scrape out the jalapeño seeds for less heat, or leave them in for more.",
+ "credit": "Adapted from a cookbook recipe"
+}
