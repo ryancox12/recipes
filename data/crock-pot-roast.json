@@ -1,0 +1,88 @@
+{
+ "title": "Crock Pot Roast",
+ "description": "Seared chuck roast with potatoes and carrots, served au jus.",
+ "category": "Beef & Pork",
+ "style": "Slow cooker",
+ "facts": [
+  "Serves: 8",
+  "Prep: 15 min",
+  "Cook: 5–10 hr"
+ ],
+ "servings": "8",
+ "prep": "PT15M",
+ "cook": "",
+ "total": "",
+ "image": "crock-pot-roast.jpg",
+ "ingredients": [
+  [
+   "Roast",
+   [
+    "3–4 lb chuck roast",
+    "2 tbsp flour",
+    "4 tbsp olive oil"
+   ]
+  ],
+  [
+   "Meat Seasoning",
+   [
+    "2 tsp brown sugar",
+    "1 tsp each salt, garlic powder, onion powder, chili powder, paprika",
+    "½ tsp black pepper"
+   ]
+  ],
+  [
+   "Au Jus",
+   [
+    "1 cup chicken broth",
+    "2 cups beef broth",
+    "1 beef bouillon cube (or 1 tsp Better Than Bouillon)",
+    "1½ tsp onion powder",
+    "1 tsp garlic powder",
+    "1 tsp low-sodium soy sauce (or Worcestershire)"
+   ]
+  ],
+  [
+   "Vegetables",
+   [
+    "2¼ lb baby potatoes",
+    "2 lb whole carrots, in halves or thirds",
+    "Broccoli and more carrots, to roast as a side"
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Season",
+   "Pat the roast completely dry. Rub the combined seasonings over all sides, then the flour."
+  ],
+  [
+   "Sear",
+   "Heat the oil in a large pan over medium-high. Sear 2–3 minutes per side, until a brown crust forms. Set aside."
+  ],
+  [
+   "Make the au jus",
+   "Whisk together the au jus ingredients. Pour some into the hot pan and scrape up the browned bits, then pour it all into the slow cooker."
+  ],
+  [
+   "Load the crock pot",
+   "Add the roast and its juices. Cut the potatoes in halves or thirds (leave 1–2 inch ones whole) and peel the carrots. Arrange the potatoes around the roast and the carrots on top."
+  ],
+  [
+   "Cook",
+   "Cover and cook on high 5–6 hours or on low 8–10 hours. Keep the lid closed so it holds its heat."
+  ],
+  [
+   "Roast the side",
+   "Near the end, roast broccoli and extra carrots in the oven."
+  ],
+  [
+   "Serve",
+   "Move the meat and vegetables to a platter and tent with foil. Serve with the cooking juices as au jus."
+  ]
+ ],
+ "tip_label": "Family note",
+ "tip": "Skip the gravy and use the sauce as au jus.",
+ "notes": [],
+ "credit": "Adapted from Stephanie · The Cozy Cook",
+ "author": "Stephanie · The Cozy Cook"
+}

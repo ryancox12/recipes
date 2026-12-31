@@ -1,0 +1,51 @@
+{
+ "title": "Watermelon / Strawberry Smoothie",
+ "description": "Fresh fruit, coconut water and Greek yogurt, lightly sweetened.",
+ "category": "Breakfast & Drinks",
+ "style": "Blender",
+ "facts": [
+  "Tool: Blender",
+  "Sweetener: Maple syrup"
+ ],
+ "servings": "",
+ "prep": "",
+ "cook": "",
+ "total": "",
+ "image": "watermelon-strawberry-smoothie.jpg",
+ "ingredients": [
+  [
+   "",
+   [
+    "2/3 cup coconut water (approx.)",
+    "1 cup strawberries, roughly chopped",
+    "1 cup watermelon, roughly chopped",
+    "½ cup plain Greek yogurt (approx.)",
+    "1 tbsp maple syrup (maybe a little less)",
+    "Brewer's yeast"
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Add the liquid",
+   "Pour the coconut water into the blender."
+  ],
+  [
+   "Add everything else",
+   "Add the strawberries, watermelon, Greek yogurt, maple syrup and brewer's yeast."
+  ],
+  [
+   "Blend",
+   "Blend until completely smooth."
+  ],
+  [
+   "Taste & serve",
+   "Adjust the sweetness if needed and serve right away."
+  ]
+ ],
+ "tip_label": "Tip",
+ "tip": "Amounts are approximate — adjust to taste.",
+ "notes": [],
+ "credit": "",
+ "author": ""
+}

@@ -1,0 +1,72 @@
+{
+ "title": "Harvest Bowl",
+ "description": "Chicken, roasted vegetables, purple rice and apple with poppyseed greens.",
+ "category": "Chicken",
+ "style": "Two bowls",
+ "facts": [
+  "Oven: 375°F",
+  "Roast: 45 min"
+ ],
+ "servings": "",
+ "prep": "",
+ "cook": "",
+ "total": "",
+ "image": "harvest-bowl.jpg",
+ "ingredients": [
+  [
+   "Hot Bowl",
+   [
+    "Chicken breast",
+    "Sweet potatoes, diced",
+    "Zucchini, cut",
+    "Purple rice",
+    "Apple, diced"
+   ]
+  ],
+  [
+   "Greens Bowl",
+   [
+    "Spinach or 50-50 mix",
+    "Poppyseed dressing",
+    "Avocado (optional)"
+   ]
+  ],
+  [
+   "Seasonings",
+   [
+    "Cayenne pepper, rosemary, oregano, onion flakes"
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Roast the vegetables",
+   "Roast the sweet potatoes and zucchini at 375°F for 45 minutes."
+  ],
+  [
+   "Cook the chicken",
+   "Make simple seasoned chicken, then dice it."
+  ],
+  [
+   "Cook the rice",
+   "Cook the purple rice according to the package."
+  ],
+  [
+   "Dress the greens",
+   "Put the greens in one bowl and toss with the poppyseed dressing."
+  ],
+  [
+   "Fill the hot bowl",
+   "In a second bowl, combine the sweet potatoes, zucchini, rice, apple and diced chicken."
+  ],
+  [
+   "Serve",
+   "Serve the two bowls together, with avocado if you like."
+  ]
+ ],
+ "tip_label": "Tip",
+ "tip": "",
+ "notes": [],
+ "credit": "",
+ "author": ""
+}

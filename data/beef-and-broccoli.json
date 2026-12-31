@@ -1,0 +1,60 @@
+{
+ "title": "Easy Beef and Broccoli",
+ "description": "Takeout-style steak and broccoli in a garlicky brown sauce.",
+ "category": "Beef & Pork",
+ "style": "Stir-fry",
+ "facts": [
+  "Serves: 4",
+  "Prep: 10 min",
+  "Cook: 10 min"
+ ],
+ "servings": "4",
+ "prep": "PT10M",
+ "cook": "PT10M",
+ "total": "",
+ "image": "beef-and-broccoli.jpg",
+ "ingredients": [
+  [
+   "",
+   [
+    "3 tbsp cornstarch, divided",
+    "1 lb flank steak, cut into thin 1-inch pieces",
+    "½ cup low-sodium soy sauce",
+    "3 tbsp light brown sugar, packed",
+    "1 tbsp garlic, minced",
+    "2 tsp fresh ginger, grated",
+    "2 tbsp vegetable oil, divided",
+    "4 cups small broccoli florets",
+    "½ cup white onion, sliced",
+    "Rice or noodles, for serving"
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Coat the beef",
+   "In a large bowl, whisk 2 tbsp of the cornstarch with 3 tbsp water. Toss in the beef."
+  ],
+  [
+   "Mix the sauce",
+   "In a small bowl, whisk the last 1 tbsp cornstarch with the soy sauce, brown sugar, garlic and ginger."
+  ],
+  [
+   "Cook the beef",
+   "Heat 1 tbsp of the oil in a large nonstick pan over medium. Cook the beef, stirring constantly, until almost cooked through. Move to a plate."
+  ],
+  [
+   "Cook the vegetables",
+   "Add the other 1 tbsp oil, then the broccoli and onion. Cook about 4 minutes, until the broccoli is tender."
+  ],
+  [
+   "Bring it together",
+   "Return the beef and pour in the sauce. Boil for 1 minute, stirring, until slightly thickened. Serve over rice or noodles."
+  ]
+ ],
+ "tip_label": "Tip",
+ "tip": "The sauce has to reach a boil for the cornstarch to thicken it. For brighter broccoli, blanch and dry it first, then cook just 2 minutes in the pan.",
+ "notes": [],
+ "credit": "Recipe by Kelly Senyei · Just a Taste",
+ "author": "Kelly Senyei · Just a Taste"
+}

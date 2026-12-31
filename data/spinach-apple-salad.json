@@ -1,0 +1,60 @@
+{
+ "title": "Spinach Apple Salad",
+ "description": "Crisp apples, goat cheese and toasted walnuts in maple Dijon dressing.",
+ "category": "Sides & Salads",
+ "style": "Quick",
+ "facts": [
+  "Serves: 4",
+  "Prep: 10 min",
+  "Cook: 5 min"
+ ],
+ "servings": "4",
+ "prep": "PT10M",
+ "cook": "PT5M",
+ "total": "",
+ "image": "spinach-apple-salad.jpg",
+ "ingredients": [
+  [
+   "Maple Dijon Dressing",
+   [
+    "2 tsp Dijon mustard",
+    "2 tsp maple syrup",
+    "2 tbsp apple cider vinegar",
+    "6 tbsp olive oil",
+    "Salt, to taste"
+   ]
+  ],
+  [
+   "Salad",
+   [
+    "8 cups spinach, heaping",
+    "2 large apples, cored and sliced",
+    "1 cup goat cheese, crumbled",
+    "1 cup walnuts, chopped and toasted"
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Toast the walnuts",
+   "Stir the walnuts constantly in a small skillet over medium-low for a few minutes, until fragrant and barely darkened."
+  ],
+  [
+   "Make the dressing",
+   "Shake the dressing ingredients in a small jar with a tight lid for 30–60 seconds, until smooth."
+  ],
+  [
+   "Assemble",
+   "Put the spinach, apples, goat cheese and walnuts in a large bowl."
+  ],
+  [
+   "Dress & toss",
+   "Drizzle with the dressing and toss. Save a few apple slices for the top if you like."
+  ]
+ ],
+ "tip_label": "Tip",
+ "tip": "The dressing keeps in the fridge for up to a week. Try blue cheese, pears, dried cranberries or red onion for a change.",
+ "notes": [],
+ "credit": "Recipe by Jessie · Life As A Strawberry",
+ "author": "Jessie · Life As A Strawberry"
+}

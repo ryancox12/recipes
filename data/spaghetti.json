@@ -1,0 +1,75 @@
+{
+ "title": "Spaghetti",
+ "description": "Slow-simmered meat sauce with Rao's, tomatoes and Italian herbs.",
+ "category": "Pasta",
+ "style": "One pot",
+ "facts": [
+  "Simmer: 1 hour",
+  "Pot: Large, with lid"
+ ],
+ "servings": "",
+ "prep": "",
+ "cook": "",
+ "total": "",
+ "image": "spaghetti.jpg",
+ "ingredients": [
+  [
+   "Sauce",
+   [
+    "Ground beef",
+    "½ onion",
+    "2 spoons minced garlic",
+    "1 jar Rao's sauce",
+    "15 oz tomato sauce",
+    "1 can diced tomatoes",
+    "Basil",
+    "Oregano",
+    "Salt and pepper"
+   ]
+  ],
+  [
+   "Serve with",
+   [
+    "Spaghetti noodles",
+    "Garlic bread",
+    "Squash and zucchini",
+    "Pepperonis"
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Brown the beef",
+   "Cook the ground beef in a large pot, adding the ½ onion halfway through."
+  ],
+  [
+   "Drain",
+   "Drain the meat."
+  ],
+  [
+   "Add garlic",
+   "Stir in the minced garlic."
+  ],
+  [
+   "Build the sauce",
+   "Add the Rao's, tomato sauce, diced tomatoes, basil, oregano, salt and pepper."
+  ],
+  [
+   "Simmer",
+   "Bring to a boil, then turn to low and cook with the lid on for 1 hour."
+  ],
+  [
+   "Skim",
+   "Skim the orange grease off the top."
+  ],
+  [
+   "Serve",
+   "Serve over spaghetti with garlic bread, squash and zucchini, and pepperonis."
+  ]
+ ],
+ "tip_label": "Tip",
+ "tip": "",
+ "notes": [],
+ "credit": "",
+ "author": ""
+}

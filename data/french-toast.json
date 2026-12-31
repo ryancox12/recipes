@@ -1,0 +1,63 @@
+{
+ "title": "French Toast",
+ "description": "Light, fluffy brioche French toast with plenty of cinnamon.",
+ "category": "Breakfast & Drinks",
+ "style": "Griddle",
+ "facts": [
+  "Serves: 4",
+  "Prep: 15 min",
+  "Cook: 15 min"
+ ],
+ "servings": "4",
+ "prep": "PT15M",
+ "cook": "PT15M",
+ "total": "",
+ "image": "french-toast.jpg",
+ "ingredients": [
+  [
+   "French Toast",
+   [
+    "4 large eggs",
+    "½ cup whole milk",
+    "1 tsp vanilla extract",
+    "1½ tsp ground cinnamon, divided",
+    "Pinch salt",
+    "8 slices brioche bread",
+    "Unsalted butter, for cooking"
+   ]
+  ],
+  [
+   "To Serve",
+   [
+    "Maple syrup, powdered sugar and berries"
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Heat the griddle",
+   "If using an electric griddle, heat it to 350°F."
+  ],
+  [
+   "Whisk the custard",
+   "In a shallow pan or pie plate, whisk the eggs, milk, vanilla, salt and half the cinnamon."
+  ],
+  [
+   "Dip",
+   "Dip both sides of each slice. After half the slices, whisk in the rest of the cinnamon so every piece gets some."
+  ],
+  [
+   "Cook",
+   "Melt a little butter on the griddle, or in a large skillet over medium. Cook 2–3 minutes per side, until golden brown."
+  ],
+  [
+   "Serve",
+   "Serve warm with maple syrup, powdered sugar and berries."
+  ]
+ ],
+ "tip_label": "Tip",
+ "tip": "To keep slices warm, set them on a wire rack over a baking sheet in a 200°F oven for up to 30 minutes.",
+ "notes": [],
+ "credit": "Recipe from Two Peas and Their Pod",
+ "author": "Two Peas and Their Pod"
+}

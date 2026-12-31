@@ -1,0 +1,74 @@
+{
+ "title": "Meatloaf",
+ "description": "Gluten-free meatloaf with a tangy ketchup glaze.",
+ "category": "Beef & Pork",
+ "style": "Baked",
+ "facts": [
+  "Oven: 350°F, then 400°F",
+  "Bake: About 65 min",
+  "Done at: 160°F inside"
+ ],
+ "servings": "",
+ "prep": "",
+ "cook": "",
+ "total": "",
+ "image": "meatloaf.jpg",
+ "ingredients": [
+  [
+   "Meatloaf",
+   [
+    "2 large eggs",
+    "½ cup quick-cooking oats, certified gluten-free",
+    "1/3 cup ketchup",
+    "1/3 cup onion, finely chopped",
+    "1 tbsp Worcestershire sauce (check label for GF; Lea & Perrins original)",
+    "1 tsp salt",
+    "½ tsp pepper",
+    "2 lb 85% lean ground beef"
+   ]
+  ],
+  [
+   "Glaze",
+   [
+    "¾ cup ketchup",
+    "2 tbsp brown sugar",
+    "2 tsp apple cider vinegar",
+    "½ tsp garlic powder",
+    "¼ tsp onion powder"
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Prep the pan",
+   "Heat the oven to 350°F. Line the bottom of a small broiler pan with foil and set the insert on top, or line a baking sheet or pan with foil."
+  ],
+  [
+   "Mix",
+   "In a large bowl, lightly whisk the eggs. Stir in the oats, ketchup, onion, Worcestershire, salt and pepper, then work in the beef until well combined."
+  ],
+  [
+   "Make the glaze",
+   "In a small bowl, stir together the ketchup, brown sugar, vinegar, garlic powder and onion powder."
+  ],
+  [
+   "Shape & bake",
+   "Form an even loaf on the pan, brush with 1/3 of the glaze and bake 45 minutes."
+  ],
+  [
+   "Glaze & finish",
+   "Raise the oven to 400°F. Brush on the rest of the glaze and bake 20 more minutes, until it reads 160°F inside. Cool 10 minutes before slicing."
+  ]
+ ],
+ "tip_label": "Storage",
+ "tip": "Leftovers keep up to 3 days in the fridge. Sliced leftovers freeze well for up to 3 months.",
+ "notes": [
+  "Use 100% grass-fed ground beef.",
+  "Double the recipe ingredients, except the salt.",
+  "Bake in a 9 × 7-inch baking dish.",
+  "Use coconut sugar instead of brown sugar in the glaze.",
+  "Let it rest, then spoon off the fat."
+ ],
+ "credit": "Recipe adapted from Mama Gourmand",
+ "author": "Mama Gourmand"
+}

@@ -1,0 +1,73 @@
+{
+ "title": "Chicken Tortilla Soup",
+ "description": "A slow cooker soup made for piling on the toppings.",
+ "category": "Soups & Stews",
+ "style": "Slow cooker",
+ "facts": [
+  "Serves: 12",
+  "Prep: 10 min",
+  "Cook: 5 hr"
+ ],
+ "servings": "12",
+ "prep": "PT10M",
+ "cook": "PT5H",
+ "total": "",
+ "image": "chicken-tortilla-soup.jpg",
+ "ingredients": [
+  [
+   "Soup",
+   [
+    "3 chicken breasts",
+    "2 tsp chili powder",
+    "1 tsp cumin",
+    "Salt and pepper, to taste",
+    "1 medium onion, chopped",
+    "2 bell peppers (1 red, 1 yellow), seeded and chopped",
+    "28 oz can whole or diced tomatoes, with juice",
+    "10 oz can diced tomatoes and green chilies, such as Rotel",
+    "3 cups low-sodium chicken broth, or more",
+    "4 oz tomato paste",
+    "1 chipotle pepper in adobo (up to 2–3)",
+    "15 oz can black beans, drained and rinsed",
+    "1 lime, juiced"
+   ]
+  ],
+  [
+   "Toppings",
+   [
+    "Sour cream, avocado, cilantro, crushed tortilla chips, grated cheese"
+   ]
+  ]
+ ],
+ "steps": [
+  [
+   "Season the chicken",
+   "Lay the chicken in the slow cooker and sprinkle with the chili powder, cumin, salt and pepper."
+  ],
+  [
+   "Add everything else",
+   "Add the onion, bell peppers, both cans of tomatoes, broth, tomato paste, chipotle and black beans. Stir."
+  ],
+  [
+   "Cook",
+   "Cover and cook on high for 5 hours or on low for 8 hours."
+  ],
+  [
+   "Brighten",
+   "Stir in the lime juice."
+  ],
+  [
+   "Shred",
+   "Break the chicken into chunks with two forks, or shred it finer. Taste and add salt if needed."
+  ],
+  [
+   "Serve",
+   "Ladle into bowls while hot and add the toppings."
+  ]
+ ],
+ "tip_label": "Tip",
+ "tip": "Use more broth if you like a thinner soup.",
+ "notes": [],
+ "credit": "Recipe by Ree Drummond · The Pioneer Woman",
+ "author": "Ree Drummond · The Pioneer Woman"
+}
